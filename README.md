@@ -1,5 +1,5 @@
 ## Hi there 👋
----
+
 Python developer, graduate of the Fullstack Python Developer course.
 All projects from the course (Python, Django/DRF, databases, frontend) 
 **[Browse all projects →](https://github.com/AlexJohannson?tab=repositories)**
