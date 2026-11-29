@@ -1,11 +1,10 @@
 ## Hi there 👋
 
-###Hi, I'm Oleksandr
-Python developer, graduate of the Fullstack Python Developer course.
+Hi, I'm Oleksandr Python developer, graduate of the Fullstack Python Developer course.
 ---
 Learning Projects
 All projects from the course (Python, Django/DRF, databases, frontend) 
-**[Browse all projects →](https://github.com/ваш_логін?tab=repositories)**
+**[Browse all projects →](https://github.com/AlexJohannson?tab=repositories)**
 ---
 Tech Stack
 Python | Django/DRF | SQL | HTML/CSS | JavaScript | Git/GitHub | React | Next.js
